@@ -29,13 +29,23 @@
         "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
       },
       {
+        "flying_item_renderer": {
+          "type": "custom",
+          "size": [16,16],
+          "renderer": "flying_item_renderer",
+          "layer": 40,
+          "property_bag": {
+            "#flying_item_renderer": true
+          }
+        }
+      },
+      {
         "stack": {
           "type": "stack_panel",
           "size": ["100%cm", "100%c"],
           "orientation": "vertical",
           "layer": 2,
           "$stack_controls": [
-            
             {
               "content@$container_content": {}
             },
