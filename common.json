@@ -1,5 +1,11 @@
 {
   "namespace": "BP_COMMON",
+  "text": {
+    "type": "label",
+    "size": ["default", "default"],
+    "layer": 2,
+    "text": "$text"
+  },
   "panel": {
     "type": "panel",
     "size": ["100%", "100%"]

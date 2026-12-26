@@ -29,13 +29,13 @@
           "bindings": [
             {
               "source_property_name": "#toggle_state",
-              "target_property_name": "#updatestate",
+              "target_property_name": "#UPDATE",
               "binding_type": "view",
               "source_control_name": "toggleUPDATEGRID",
               "binding_condition": "always"
             },
             {
-              "source_property_name": "((#how_many_before + (#showing * 1))  * ((#updatestate * 0) + 1))",
+              "source_property_name": "((#how_many_before + (#showing * 1))  * ((#UPDATE * 0) + 1))",
               "target_property_name": "#bra",
               "binding_type": "view",
               "source_control_name": "DATA",
@@ -43,7 +43,7 @@
               "binding_condition": "always"
             },
             {
-              "source_property_name": "(#bra * ((#updatestate * 0) + 1))",
+              "source_property_name": "(#bra * ((#UPDATE * 0) + 1))",
               "target_property_name": "#how_many_now",
               "binding_type": "view"
             }
@@ -75,19 +75,19 @@
             },
             {
               "binding_type": "view",
-              "source_property_name": "(#is_not_empty or #is_being_searched or (not #updatestate))",
+              "source_property_name": "(#is_not_empty or #is_being_searched or (not #UPDATE))",
               "target_property_name": "#showing",
               "binding_condition": "always"
             },
             {
               "source_property_name": "#toggle_state",
-              "target_property_name": "#updatestate",
+              "target_property_name": "#UPDATE",
               "binding_type": "view",
               "source_control_name": "toggleUPDATEGRID",
               "binding_condition": "always"
             },
             {
-              "source_property_name": "(#how_many_now * ((#updatestate * 0) + 1))",
+              "source_property_name": "(#how_many_now * ((#UPDATE * 0) + 1))",
               "target_property_name": "#how_many_before",
               "binding_type": "view",
               "source_control_name": "('BP_SLOT_TEMPLATE_' + ($collection_index - 1))",
@@ -106,7 +106,7 @@
           "bindings": [
             {
               "source_property_name": "#toggle_state",
-              "target_property_name": "#updatestate",
+              "target_property_name": "#UPDATE",
               "binding_type": "view",
               "source_control_name": "toggleUPDATEGRID",
               "binding_condition": "always"
@@ -114,7 +114,7 @@
             {
               "source_control_name": "DATA",
               "resolve_sibling_scope": true,
-              "source_property_name": "('§r' + #how_many_before + '|' + #showing * ((#updatestate * 0) + 1))",
+              "source_property_name": "('§r' + #how_many_before + '|' + #showing * ((#UPDATE * 0) + 1))",
               "target_property_name": "#text",
               "binding_type": "view",
               "binding_condition": "always"
@@ -139,13 +139,13 @@
           "bindings": [
             {
               "source_property_name": "#toggle_state",
-              "target_property_name": "#updatestate",
+              "target_property_name": "#UPDATE",
               "binding_type": "view",
               "source_control_name": "toggleUPDATEGRID",
               "binding_condition": "always"
             },
             {
-              "source_property_name": "(#how_many_before * ((#updatestate * 0) + 1))",
+              "source_property_name": "(#how_many_before * ((#UPDATE * 0) + 1))",
               "target_property_name": "#came_before",
               "binding_type": "view",
               "source_control_name": "DATA",
@@ -159,13 +159,13 @@
               "resolve_sibling_scope": true
             },
             {
-              "source_property_name": "(((#came_before - ((#came_before / 3) * 3)) * 1.0)  * ((#updatestate * 0) + 1))",
+              "source_property_name": "(((#came_before - ((#came_before / 3) * 3)) * 1.0)  * ((#UPDATE * 0) + 1))",
               "target_property_name": "#anchored_offset_value_x",
               "binding_type": "view",
               "binding_condition": "always"
             },
             {
-              "source_property_name": "(((#came_before / 3) * 1.0)  * ((#updatestate * 0) + 1))",
+              "source_property_name": "(((#came_before / 3) * 1.0)  * ((#UPDATE * 0) + 1))",
               "target_property_name": "#anchored_offset_value_y",
               "binding_type": "view",
               "binding_condition": "always"
