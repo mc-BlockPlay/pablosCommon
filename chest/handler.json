@@ -1,71 +1,71 @@
 {
-  "namespace": "BP_COMMON_CHEST_handler",
+    "namespace": "BP_COMMON_CHEST_handler",
 
-  "main@BP_COMMON.panel": {
-    "size": ["100%", "100%"],
-    "controls": [
-      {
-        "main@BP_CONTAINER_terminal.main": {}
-      },
-      {
-        "vanilla@BP_COMMON.panel": {
-          "property_bag": {
-            "#BP_container_title": "$container_title"
-          },
-          "bindings": [
+    "main@BP_COMMON.panel": {
+        "size": ["100%", "100%"],
+        "controls": [
             {
-              "binding_type": "view",
-              "source_property_name": "((#BP_container_title - 'BlockPlay_') = #BP_container_title)",
-              "target_property_name": "#visible"
-            }
-          ],
-          "variables": [
-            {
-              "requires": "$desktop_screen",
-              "$screen_content": "chest.small_chest_panel"
+                "main@BP_CONTAINER_terminal.main": {}
             },
             {
-              "requires": "$pocket_screen",
-              "$screen_content": "pocket_containers.small_chest_panel"
+                "vanilla@BP_COMMON.panel": {
+                    "property_bag": {
+                        "#BP_container_title": "$container_title"
+                    },
+                    "bindings": [
+                        {
+                            "binding_type": "view",
+                            "source_property_name": "((#BP_container_title - 'BlockPlay_') = #BP_container_title)",
+                            "target_property_name": "#visible"
+                        }
+                    ],
+                    "variables": [
+                        {
+                            "requires": "$desktop_screen",
+                            "$screen_content": "chest.small_chest_panel"
+                        },
+                        {
+                            "requires": "$pocket_screen",
+                            "$screen_content": "pocket_containers.small_chest_panel"
+                        }
+                    ],
+                    "controls": [
+                        {
+                            "vanilla_content@$screen_content": {}
+                        }
+                    ]
+                }
             }
-          ],
-          "controls": [
-            {
-              "vanilla_content@$screen_content": {}
-            }
-          ]
-        }
-      }
-    ]
-  },
-
-  "container@BP_COMMON.panel": {
-    "$flag": "bp_container",
-    "$content": "BP_COMMON_CHEST_common.cbi",
-    "$bottom_bigger|default": false,
-
-    "property_bag": {
-      "#BP_container_title": "$container_title",
-      "#flag": "$flag"
+        ]
     },
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_property_name": "((#BP_container_title - ('BlockPlay_' + #flag)) = #BP_container_title)",
-        "target_property_name": "#equals"
-      },
-      {
-        "binding_type": "view",
-        "source_property_name": "(not #equals)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "controls": [
-      {
-        "container_content@BP_COMMON_CHEST_common.player_container": {
-          "$container_content": "$content"
-        }
-      }
-    ]
-  }
+
+    "container@BP_COMMON.panel": {
+        "$flag": "bp_container",
+        "$content": "BP_COMMON_CHEST_common.cbi",
+        "$bottom_bigger|default": false,
+
+        "property_bag": {
+            "#BP_container_title": "$container_title",
+            "#flag": "$flag"
+        },
+        "bindings": [
+            {
+                "binding_type": "view",
+                "source_property_name": "((#BP_container_title - ('BlockPlay_' + #flag)) = #BP_container_title)",
+                "target_property_name": "#equals"
+            },
+            {
+                "binding_type": "view",
+                "source_property_name": "(not #equals)",
+                "target_property_name": "#visible"
+            }
+        ],
+        "controls": [
+            {
+                "container_content@BP_COMMON_CHEST_common.player_container": {
+                    "$container_content": "$content"
+                }
+            }
+        ]
+    }
 }
